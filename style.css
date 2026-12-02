@@ -46,6 +46,15 @@ nav { display: flex; flex-wrap: wrap; gap: .25rem clamp(.85rem, 3vw, 2.5rem); }
 nav a { color: var(--light-text); font-weight: 650; text-decoration: none; }
 .header nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .header nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; text-underline-offset: .45em; }
+.header nav .language-switch {
+  padding-inline: .75rem;
+  border: 1px solid var(--line);
+  border-radius: 100vw;
+  color: var(--heading);
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.header nav .language-switch:hover { border-color: var(--link); color: var(--link); }
 nav a:hover, .footer a:hover { color: var(--accent); }
 .hero {
   display: grid;
@@ -231,6 +240,10 @@ figcaption { display: flex; justify-content: space-between; align-items: baselin
 .reference-groups ul { margin: .3rem 0 0; padding-left: 1.2rem; }
 .reference-groups li + li { margin-top: .35rem; }
 .footer { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: 1.4rem; border-top: 1px solid var(--line); }
+html[lang="en"] { --font-display: Georgia, "Times New Roman", serif; --font-body: system-ui, sans-serif; }
+html[lang="en"] .hero h1 { letter-spacing: -.055em; }
+html[lang="en"] .lead { max-width: 48ch; }
+html[lang="en"] .section-heading p, html[lang="en"] .method p, html[lang="en"] .timeline p { max-width: 62ch; }
 @media (max-width: 50rem) {
   .hero {
     grid-template-columns: 1fr;
@@ -252,6 +265,7 @@ figcaption { display: flex; justify-content: space-between; align-items: baselin
 @media (max-width: 36rem) {
   .header { flex-wrap: wrap; gap: .15rem 1rem; padding-block: .7rem .4rem; }
   .header nav { gap: .15rem .85rem; font-size: .95rem; }
+  .header nav .language-switch { padding-inline: .55rem; }
   .hero { padding-block: 2.3rem; }
   h1 { font-size: clamp(2rem, 8.2vw, 2.9rem); }
   .model-method { padding: .9rem; }

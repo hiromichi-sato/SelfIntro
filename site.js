@@ -1,6 +1,13 @@
 const video = document.querySelector("#hero-video");
 const motion = document.querySelector("#motion");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const english = document.documentElement.lang === "en";
+const labels = {
+  play: english ? "Play video" : "映像を再生",
+  pause: english ? "Pause video" : "映像を一時停止",
+  startSlideshow: english ? "Start slideshow" : "自動送りを開始",
+  pauseSlideshow: english ? "Pause slideshow" : "自動送りを停止",
+};
 
 if (video && motion) {
   function playBackground() {
@@ -8,16 +15,16 @@ if (video && motion) {
       video.src = video.dataset.src;
     }
     video.play().catch(() => {
-      motion.textContent = "映像を再生";
+      motion.textContent = labels.play;
     });
   }
 
   video.addEventListener("playing", () => {
     video.classList.add("is-playing");
-    motion.textContent = "映像を一時停止";
+    motion.textContent = labels.pause;
   });
   video.addEventListener("pause", () => {
-    motion.textContent = "映像を再生";
+    motion.textContent = labels.play;
   });
   video.addEventListener("error", () => {
     video.classList.remove("is-playing");
@@ -94,7 +101,7 @@ if (shipGallery && shipGallery.children.length > 1) {
 
   function setRotation(enabled) {
     rotating = enabled;
-    rotation.textContent = enabled ? "自動送りを停止" : "自動送りを開始";
+    rotation.textContent = enabled ? labels.pauseSlideshow : labels.startSlideshow;
   }
 
   function stepPhoto(direction) {
