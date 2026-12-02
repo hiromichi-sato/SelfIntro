@@ -254,7 +254,8 @@ figcaption { display: flex; justify-content: space-between; align-items: baselin
 .footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .65rem 2rem; padding-block: 1.15rem; border-top: 1px solid var(--line); font-size: .875rem; }
 .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem 1.15rem; }
 .footer-profiles .social-link { color: var(--light-text); font-weight: 600; }
-.footer-profiles .footer-directory { color: var(--caption-text); font-size: .8rem; font-weight: 400; text-decoration: underline; text-decoration-color: var(--line); }
+.footer-profiles .footer-directory { flex-basis: 100%; line-height: 1.4; }
+.footer-directory a { color: var(--caption-text); font-size: .8rem; font-weight: 400; text-decoration: underline; text-decoration-color: var(--line); }
 .footer-profiles a:hover { color: var(--accent); }
 html[lang="en"] { --font-display: Georgia, "Times New Roman", serif; --font-body: system-ui, sans-serif; }
 html[lang="en"] .hero h1 { letter-spacing: -.055em; }
