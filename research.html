@@ -37,17 +37,17 @@
     <section id="work" class="work section" aria-labelledby="work-title">
       <div class="section-heading">
         <h1 id="work-title" class="page-title">海の動きを追う。</h1>
-        <p>衛星で海面を広く捉え、船上から海の中を観測します。データを解析して変化を捉え、数値モデルで海の流れと生態系の関係を調べます。</p>
+        <p>衛星データから海面の渦や前線を捉え、数値シミュレーションで流れと生態系の関係を調べます。</p>
       </div>
       <nav class="research-index" aria-label="研究手法の目次">
         <a href="#satellite">衛星観測・データ解析</a>
-        <a href="#ship">船上観測</a>
-        <a href="#model">物理・生態系結合モデル</a>
+        <a href="#model">数値シミュレーション</a>
+        <a href="#ship">実観測</a>
       </nav>
-      <div class="observations">
-        <article id="satellite" class="method">
-          <h3>衛星観測・データ解析</h3>
-          <p>衛星データを地図にして、海面に現れる渦や前線などの空間パターンを読み取ります。</p>
+      <article id="satellite" class="method satellite-method" aria-labelledby="satellite-title">
+        <h2 id="satellite-title" class="method-title">衛星観測・データ解析</h2>
+        <p>衛星データを地図にして、海面に現れる渦や前線などの空間パターンを読み取ります。</p>
+        <div class="satellite-layout">
           <figure>
             <div class="satellite-pair">
               <a href="./assets/satellite-map.webp"><img src="./assets/satellite-map.webp" alt="渦状の模様が見える衛星データの分布図を拡大"></a>
@@ -55,62 +55,25 @@
             </div>
             <figcaption>衛星データの可視化例</figcaption>
           </figure>
-        </article>
-        <article id="ship" class="method">
-          <h3>船上観測</h3>
-          <p>船から観測機器を海中に降ろし、海面下の状態を現場で調べます。</p>
-          <figure>
-            <a href="./assets/ship/p9240401.webp"><img class="ship-photo" src="./assets/ship/p9240401.webp" alt="観測船のそばの水面にある観測機器の写真を拡大"></a>
-          </figure>
-        </article>
-      </div>
-      <div class="observation-archive">
-        <article class="method">
-          <h3>海の渦は、どう動く？</h3>
-          <p>絶対力学高度（ADT）の分布を日ごとに表示し、渦の位置と形の変化を追います。</p>
-          <figure class="media-embed satellite-video">
-            <video id="adt-video" width="500" height="500" controls muted loop playsinline preload="none" data-preview poster="./assets/satellite-video.webp" aria-labelledby="adt-title">
-              <source src="./assets/satellite-eddy.mp4" type="video/mp4">
-            </video>
-            <figcaption class="video-caption"><a id="adt-title" href="./assets/satellite-eddy.mp4" aria-label="絶対力学高度の動画を開く">絶対力学高度（ADT）の時系列</a><button type="button" class="motion" data-video-control aria-controls="adt-video" aria-describedby="adt-title" hidden>映像を再生</button></figcaption>
-          </figure>
-        </article>
-        <section class="method ship-archive" aria-labelledby="ship-photos-title">
-          <h3 id="ship-photos-title">船上観測の写真</h3>
-          <p>観測機器や航行中の海況の写真です。横にスワイプして見られ、写真を選ぶと拡大できます。</p>
-          <div class="carousel-controls" hidden>
-            <button type="button" data-rotate aria-controls="ship-gallery">自動送りを停止</button>
-            <button type="button" data-step="-1" aria-controls="ship-gallery">前の写真</button>
-            <button type="button" data-step="1" aria-controls="ship-gallery">次の写真</button>
+          <div>
+            <h3>海の渦は、どう動く？</h3>
+            <p>絶対力学高度（ADT）の分布を日ごとに表示し、渦の位置と形の変化を追います。</p>
+            <figure class="media-embed satellite-video">
+              <video id="adt-video" width="500" height="500" controls muted loop playsinline preload="none" data-preview poster="./assets/satellite-video.webp" aria-labelledby="adt-title">
+                <source src="./assets/satellite-eddy.mp4" type="video/mp4">
+              </video>
+              <figcaption class="video-caption"><a id="adt-title" href="./assets/satellite-eddy.mp4" aria-label="絶対力学高度の動画を開く">絶対力学高度（ADT）の時系列</a><button type="button" class="motion" data-video-control aria-controls="adt-video" aria-describedby="adt-title" hidden>映像を再生</button></figcaption>
+            </figure>
           </div>
-          <div id="ship-gallery" class="ship-gallery" role="region" aria-label="船上観測の写真一覧" tabindex="0">
-              <figure><a href="./assets/ship/p9230375.webp"><img src="./assets/ship/p9230375.webp" alt="舷側から見た海中の観測機器の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230378.webp"><img src="./assets/ship/p9230378.webp" alt="船尾の観測設備の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230379.webp"><img src="./assets/ship/p9230379.webp" alt="舷側の作業区画と海況の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230383.webp"><img src="./assets/ship/p9230383.webp" alt="うねりのある海面と沿岸の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230387.webp"><img src="./assets/ship/p9230387.webp" alt="船上から望む沿岸の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230388.webp"><img src="./assets/ship/p9230388.webp" alt="穏やかな海面と遠方の陸地の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230389.webp"><img src="./assets/ship/p9230389.webp" alt="雲が映る海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230392.webp"><img src="./assets/ship/p9230392.webp" alt="海中の青い視野の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9230393.webp"><img src="./assets/ship/p9230393.webp" alt="船のそばの海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240394.webp"><img src="./assets/ship/p9240394.webp" alt="甲板上の観測機器の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240395.webp"><img src="./assets/ship/p9240395.webp" alt="観測機器と甲板上のケーブルの写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240396.webp"><img src="./assets/ship/p9240396.webp" alt="晴天時の航行中の海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240400.webp"><img src="./assets/ship/p9240400.webp" alt="海上から見た山並みの写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240401.webp"><img src="./assets/ship/p9240401.webp" alt="水面付近の観測機器の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240402.webp"><img src="./assets/ship/p9240402.webp" alt="船体に沿って見える海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240403.webp"><img src="./assets/ship/p9240403.webp" alt="日差しと航跡の写真を拡大" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="./assets/ship/p9240406.webp"><img src="./assets/ship/p9240406.webp" alt="晴天時の水平線の写真を拡大" loading="lazy" decoding="async"></a></figure>
-          </div>
-        </section>
-      </div>
-      <article id="model" class="method model-method">
+        </div>
+      </article>
+      <article id="model" class="method model-method" aria-labelledby="model-title">
         <div class="model-intro">
-          <h3>物理・生態系結合モデル</h3>
-          <p>水温・塩分などの海洋物理と、植物プランクトンや栄養塩などの生態系の変化を数値計算します。ここではNPZDとNEMUROの可視化に加え、海洋物理の例として黒潮域の塩分を紹介します。</p>
+          <h2 id="model-title" class="method-title">数値シミュレーション</h2>
+          <p>物理・生態系結合モデルを用いて、水温・塩分や、植物プランクトン・栄養塩の変化を計算します。ここではNPZDとNEMUROの可視化に加え、海洋物理の例として黒潮域の塩分を紹介します。</p>
         </div>
         <section class="model-group" aria-labelledby="npzd-title">
-          <h4 id="npzd-title">NPZDモデル</h4>
+          <h3 id="npzd-title">NPZDモデル</h3>
           <div class="gallery">
             <figure class="media-embed">
               <video id="phy-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/plankton.webp" aria-labelledby="phy-title">
@@ -127,7 +90,7 @@
           </div>
         </section>
         <section class="model-group" aria-labelledby="nemuro-title">
-          <h4 id="nemuro-title">伊豆周辺の生態系モデル（NEMURO）</h4>
+          <h3 id="nemuro-title">伊豆周辺の生態系モデル（NEMURO）</h3>
           <p>小型・大型の植物プランクトンを分けて、分布の時間変化を見比べます。</p>
           <div class="gallery">
             <figure class="media-embed">
@@ -146,7 +109,7 @@
         </section>
         <section class="model-group model-single" aria-labelledby="physical-title">
           <div>
-            <h4 id="physical-title">海洋物理モデル</h4>
+            <h3 id="physical-title">海洋物理モデル</h3>
             <p>黒潮域の塩分分布が時間とともに変わる様子を可視化しています。</p>
           </div>
           <figure class="media-embed">
@@ -157,6 +120,34 @@
           </figure>
         </section>
       </article>
+      <section id="ship" class="method ship-archive" aria-labelledby="ship-photos-title">
+        <h2 id="ship-photos-title">実観測</h2>
+        <p>研究に応じて、船上からの観測も行います。</p>
+        <div class="carousel-controls" hidden>
+          <button type="button" data-rotate aria-controls="ship-gallery">自動送りを停止</button>
+          <button type="button" data-step="-1" aria-controls="ship-gallery">前の写真</button>
+          <button type="button" data-step="1" aria-controls="ship-gallery">次の写真</button>
+        </div>
+        <div id="ship-gallery" class="ship-gallery" role="region" aria-label="船上観測の写真一覧" tabindex="0">
+          <figure><a href="./assets/ship/p9230375.webp"><img src="./assets/ship/p9230375.webp" alt="舷側から見た海中の観測機器の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230378.webp"><img src="./assets/ship/p9230378.webp" alt="船尾の観測設備の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230379.webp"><img src="./assets/ship/p9230379.webp" alt="舷側の作業区画と海況の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230383.webp"><img src="./assets/ship/p9230383.webp" alt="うねりのある海面と沿岸の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230387.webp"><img src="./assets/ship/p9230387.webp" alt="船上から望む沿岸の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230388.webp"><img src="./assets/ship/p9230388.webp" alt="穏やかな海面と遠方の陸地の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230389.webp"><img src="./assets/ship/p9230389.webp" alt="雲が映る海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230392.webp"><img src="./assets/ship/p9230392.webp" alt="海中の青い視野の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9230393.webp"><img src="./assets/ship/p9230393.webp" alt="船のそばの海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240394.webp"><img src="./assets/ship/p9240394.webp" alt="甲板上の観測機器の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240395.webp"><img src="./assets/ship/p9240395.webp" alt="観測機器と甲板上のケーブルの写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240396.webp"><img src="./assets/ship/p9240396.webp" alt="晴天時の航行中の海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240400.webp"><img src="./assets/ship/p9240400.webp" alt="海上から見た山並みの写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240401.webp"><img src="./assets/ship/p9240401.webp" alt="水面付近の観測機器の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240402.webp"><img src="./assets/ship/p9240402.webp" alt="船体に沿って見える海面の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240403.webp"><img src="./assets/ship/p9240403.webp" alt="日差しと航跡の写真を拡大" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/ship/p9240406.webp"><img src="./assets/ship/p9240406.webp" alt="晴天時の水平線の写真を拡大" loading="lazy" decoding="async"></a></figure>
+        </div>
+      </section>
     </section>
   </main>
   <footer class="footer">

@@ -37,17 +37,17 @@
     <section id="work" class="work section" aria-labelledby="work-title">
       <div class="section-heading">
         <h1 id="work-title" class="page-title">Tracking a changing ocean</h1>
-        <p>Satellites give us a broad view of the sea surface, while ships let us make measurements below it. I use data analysis and numerical models to study how currents interact with marine ecosystems.</p>
+        <p>I use satellite data to track ocean eddies and fronts, and numerical simulations to study how currents interact with marine ecosystems.</p>
       </div>
       <nav class="research-index" aria-label="Research methods">
         <a href="#satellite">Satellite observations and data analysis</a>
-        <a href="#ship">Shipboard observations</a>
-        <a href="#model">Coupled physical–ecosystem models</a>
+        <a href="#model">Numerical simulations</a>
+        <a href="#ship">Field observations</a>
       </nav>
-      <div class="observations">
-        <article id="satellite" class="method">
-          <h3>Satellite observations and data analysis</h3>
-          <p>Mapping satellite data reveals surface patterns such as eddies and fronts.</p>
+      <article id="satellite" class="method satellite-method" aria-labelledby="satellite-title">
+        <h2 id="satellite-title" class="method-title">Satellite observations and data analysis</h2>
+        <p>Mapping satellite data reveals surface patterns such as eddies and fronts.</p>
+        <div class="satellite-layout">
           <figure>
             <div class="satellite-pair">
               <a href="../assets/satellite-map.webp"><img src="../assets/satellite-map.webp" alt="Enlarge the satellite map showing eddy-like patterns"></a>
@@ -55,62 +55,25 @@
             </div>
             <figcaption>Examples of satellite data visualization</figcaption>
           </figure>
-        </article>
-        <article id="ship" class="method">
-          <h3>Shipboard observations</h3>
-          <p>Instruments lowered from a research vessel measure conditions beneath the sea surface.</p>
-          <figure>
-            <a href="../assets/ship/p9240401.webp"><img class="ship-photo" src="../assets/ship/p9240401.webp" alt="Enlarge the photo of an instrument at the water’s surface beside a research vessel"></a>
-          </figure>
-        </article>
-      </div>
-      <div class="observation-archive">
-        <article class="method">
-          <h3>How do ocean eddies move?</h3>
-          <p>Daily maps of absolute dynamic topography (ADT) show changes in an eddy’s position and shape.</p>
-          <figure class="media-embed satellite-video">
-            <video id="adt-video" width="500" height="500" controls muted loop playsinline preload="none" data-preview poster="../assets/satellite-video.webp" aria-labelledby="adt-title">
-              <source src="../assets/satellite-eddy.mp4" type="video/mp4">
-            </video>
-            <figcaption class="video-caption"><a id="adt-title" href="../assets/satellite-eddy.mp4" aria-label="Open the absolute dynamic topography video">Absolute dynamic topography (ADT) over time</a><button type="button" class="motion" data-video-control aria-controls="adt-video" aria-describedby="adt-title" hidden>Play video</button></figcaption>
-          </figure>
-        </article>
-        <section class="method ship-archive" aria-labelledby="ship-photos-title">
-          <h3 id="ship-photos-title">Shipboard observation photos</h3>
-          <p>Swipe to see instruments and sea conditions during the cruise. Select a photo to enlarge it.</p>
-          <div class="carousel-controls" hidden>
-            <button type="button" data-rotate aria-controls="ship-gallery">Pause slideshow</button>
-            <button type="button" data-step="-1" aria-controls="ship-gallery">Previous photo</button>
-            <button type="button" data-step="1" aria-controls="ship-gallery">Next photo</button>
+          <div>
+            <h3>How do ocean eddies move?</h3>
+            <p>Daily maps of absolute dynamic topography (ADT) show changes in an eddy’s position and shape.</p>
+            <figure class="media-embed satellite-video">
+              <video id="adt-video" width="500" height="500" controls muted loop playsinline preload="none" data-preview poster="../assets/satellite-video.webp" aria-labelledby="adt-title">
+                <source src="../assets/satellite-eddy.mp4" type="video/mp4">
+              </video>
+              <figcaption class="video-caption"><a id="adt-title" href="../assets/satellite-eddy.mp4" aria-label="Open the absolute dynamic topography video">Absolute dynamic topography (ADT) over time</a><button type="button" class="motion" data-video-control aria-controls="adt-video" aria-describedby="adt-title" hidden>Play video</button></figcaption>
+            </figure>
           </div>
-          <div id="ship-gallery" class="ship-gallery" role="region" aria-label="Shipboard observation gallery" tabindex="0">
-              <figure><a href="../assets/ship/p9230375.webp"><img src="../assets/ship/p9230375.webp" alt="Enlarge the photo of a submerged instrument seen from the ship" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230378.webp"><img src="../assets/ship/p9230378.webp" alt="Enlarge the photo of equipment at the stern" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230379.webp"><img src="../assets/ship/p9230379.webp" alt="Enlarge the photo of the working deck and sea conditions" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230383.webp"><img src="../assets/ship/p9230383.webp" alt="Enlarge the photo of ocean swell and the coastline" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230387.webp"><img src="../assets/ship/p9230387.webp" alt="Enlarge the photo of the coastline from the ship" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230388.webp"><img src="../assets/ship/p9230388.webp" alt="Enlarge the photo of calm water and distant land" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230389.webp"><img src="../assets/ship/p9230389.webp" alt="Enlarge the photo of clouds reflected in the sea" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230392.webp"><img src="../assets/ship/p9230392.webp" alt="Enlarge the underwater photo" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9230393.webp"><img src="../assets/ship/p9230393.webp" alt="Enlarge the photo of the sea beside the ship" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240394.webp"><img src="../assets/ship/p9240394.webp" alt="Enlarge the photo of instruments on deck" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240395.webp"><img src="../assets/ship/p9240395.webp" alt="Enlarge the photo of instruments and cables on deck" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240396.webp"><img src="../assets/ship/p9240396.webp" alt="Enlarge the photo of the ocean underway in clear weather" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240400.webp"><img src="../assets/ship/p9240400.webp" alt="Enlarge the photo of mountains seen from the sea" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240401.webp"><img src="../assets/ship/p9240401.webp" alt="Enlarge the photo of an instrument near the surface" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240402.webp"><img src="../assets/ship/p9240402.webp" alt="Enlarge the photo of the sea alongside the hull" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240403.webp"><img src="../assets/ship/p9240403.webp" alt="Enlarge the photo of sunlight and the ship’s wake" loading="lazy" decoding="async"></a></figure>
-              <figure><a href="../assets/ship/p9240406.webp"><img src="../assets/ship/p9240406.webp" alt="Enlarge the photo of the horizon in clear weather" loading="lazy" decoding="async"></a></figure>
-          </div>
-        </section>
-      </div>
-      <article id="model" class="method model-method">
+        </div>
+      </article>
+      <article id="model" class="method model-method" aria-labelledby="model-title">
         <div class="model-intro">
-          <h3>Coupled physical–ecosystem models</h3>
-          <p>Numerical models simulate ocean properties such as temperature and salinity, along with ecosystem variables such as phytoplankton and nutrients. The examples below feature the NPZD and NEMURO models and salinity in the Kuroshio region.</p>
+          <h2 id="model-title" class="method-title">Numerical simulations</h2>
+          <p>Coupled physical–ecosystem models simulate ocean temperature, salinity, phytoplankton, and nutrients. The examples below feature the NPZD and NEMURO models and salinity in the Kuroshio region.</p>
         </div>
         <section class="model-group" aria-labelledby="npzd-title">
-          <h4 id="npzd-title">NPZD model</h4>
+          <h3 id="npzd-title">NPZD model</h3>
           <div class="gallery">
             <figure class="media-embed">
               <video id="phy-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="../assets/plankton.webp" aria-labelledby="phy-title">
@@ -127,7 +90,7 @@
           </div>
         </section>
         <section class="model-group" aria-labelledby="nemuro-title">
-          <h4 id="nemuro-title">Ecosystem model for the Izu region (NEMURO)</h4>
+          <h3 id="nemuro-title">Ecosystem model for the Izu region (NEMURO)</h3>
           <p>Compare how the distributions of small and large phytoplankton change over time.</p>
           <div class="gallery">
             <figure class="media-embed">
@@ -146,7 +109,7 @@
         </section>
         <section class="model-group model-single" aria-labelledby="physical-title">
           <div>
-            <h4 id="physical-title">Physical ocean model</h4>
+            <h3 id="physical-title">Physical ocean model</h3>
             <p>This animation shows how salinity in the Kuroshio region changes over time.</p>
           </div>
           <figure class="media-embed">
@@ -157,6 +120,34 @@
           </figure>
         </section>
       </article>
+      <section id="ship" class="method ship-archive" aria-labelledby="ship-photos-title">
+        <h2 id="ship-photos-title">Field observations</h2>
+        <p>I also take part in shipboard observations when the research calls for them.</p>
+        <div class="carousel-controls" hidden>
+          <button type="button" data-rotate aria-controls="ship-gallery">Pause slideshow</button>
+          <button type="button" data-step="-1" aria-controls="ship-gallery">Previous photo</button>
+          <button type="button" data-step="1" aria-controls="ship-gallery">Next photo</button>
+        </div>
+        <div id="ship-gallery" class="ship-gallery" role="region" aria-label="Shipboard observation gallery" tabindex="0">
+          <figure><a href="../assets/ship/p9230375.webp"><img src="../assets/ship/p9230375.webp" alt="Enlarge the photo of a submerged instrument seen from the ship" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230378.webp"><img src="../assets/ship/p9230378.webp" alt="Enlarge the photo of equipment at the stern" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230379.webp"><img src="../assets/ship/p9230379.webp" alt="Enlarge the photo of the working deck and sea conditions" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230383.webp"><img src="../assets/ship/p9230383.webp" alt="Enlarge the photo of ocean swell and the coastline" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230387.webp"><img src="../assets/ship/p9230387.webp" alt="Enlarge the photo of the coastline from the ship" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230388.webp"><img src="../assets/ship/p9230388.webp" alt="Enlarge the photo of calm water and distant land" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230389.webp"><img src="../assets/ship/p9230389.webp" alt="Enlarge the photo of clouds reflected in the sea" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230392.webp"><img src="../assets/ship/p9230392.webp" alt="Enlarge the underwater photo" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9230393.webp"><img src="../assets/ship/p9230393.webp" alt="Enlarge the photo of the sea beside the ship" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240394.webp"><img src="../assets/ship/p9240394.webp" alt="Enlarge the photo of instruments on deck" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240395.webp"><img src="../assets/ship/p9240395.webp" alt="Enlarge the photo of instruments and cables on deck" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240396.webp"><img src="../assets/ship/p9240396.webp" alt="Enlarge the photo of the ocean underway in clear weather" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240400.webp"><img src="../assets/ship/p9240400.webp" alt="Enlarge the photo of mountains seen from the sea" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240401.webp"><img src="../assets/ship/p9240401.webp" alt="Enlarge the photo of an instrument near the surface" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240402.webp"><img src="../assets/ship/p9240402.webp" alt="Enlarge the photo of the sea alongside the hull" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240403.webp"><img src="../assets/ship/p9240403.webp" alt="Enlarge the photo of sunlight and the ship’s wake" loading="lazy" decoding="async"></a></figure>
+          <figure><a href="../assets/ship/p9240406.webp"><img src="../assets/ship/p9240406.webp" alt="Enlarge the photo of the horizon in clear weather" loading="lazy" decoding="async"></a></figure>
+        </div>
+      </section>
     </section>
   </main>
   <footer class="footer">
