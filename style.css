@@ -293,3 +293,22 @@ html[lang="en"] .section-heading p, html[lang="en"] .method p, html[lang="en"] .
 @media (prefers-reduced-motion: reduce) {
   .hero-art video, .satellite-pair img, .ship-gallery img { transition: none; }
 }
+
+/* Keep navigation and external profiles visible while reading. */
+html { scroll-padding-top: 9rem; scroll-padding-bottom: 10rem; }
+.header { position: sticky; top: 0; z-index: 20; }
+body { padding-bottom: 8rem; }
+.footer {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 20;
+  background: var(--deep);
+  padding-block: .65rem;
+  padding-bottom: max(.65rem, env(safe-area-inset-bottom));
+}
+.skip-link { z-index: 30; }
+@media (max-width: 50rem) {
+  body { padding-bottom: 10rem; }
+  .footer { gap: .3rem 1rem; }
+  .footer-profiles { gap: .2rem 1rem; }
+}
