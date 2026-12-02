@@ -42,11 +42,11 @@
         <a class="pill" href="./research.html">Explore the research</a>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <video id="hero-video" muted loop playsinline preload="none" data-src="../assets/ecosystem-loop.mp4"></video>
+        <video id="hero-video" data-preview muted loop playsinline preload="none" data-src="../assets/ecosystem-loop.mp4"></video>
       </div>
-      <div class="hero-caption">
-        <span>Phytoplankton distribution <small>NPZD model</small></span>
-        <button type="button" class="motion" id="motion" aria-controls="hero-video" hidden>Play video</button>
+      <div class="video-caption hero-caption">
+        <span id="hero-video-title">Phytoplankton distribution <small>NPZD model</small></span>
+        <button type="button" class="motion" data-video-control aria-controls="hero-video" aria-describedby="hero-video-title" hidden>Play video</button>
       </div>
     </section>
     <section class="section home-index" aria-labelledby="home-index-title">

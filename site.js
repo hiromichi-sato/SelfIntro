@@ -1,5 +1,3 @@
-const video = document.querySelector("#hero-video");
-const motion = document.querySelector("#motion");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const english = document.documentElement.lang === "en";
 const labels = {
@@ -9,60 +7,22 @@ const labels = {
   pauseSlideshow: english ? "Pause slideshow" : "自動送りを停止",
 };
 
-if (video && motion) {
-  function playBackground() {
-    if (!video.hasAttribute("src")) {
-      video.src = video.dataset.src;
-    }
-    video.play().catch(() => {
-      motion.textContent = labels.play;
-    });
-  }
+const previews = new Map();
 
-  video.addEventListener("playing", () => {
-    video.classList.add("is-playing");
-    motion.textContent = labels.pause;
-  });
-  video.addEventListener("pause", () => {
-    motion.textContent = labels.play;
-  });
-  video.addEventListener("error", () => {
-    video.classList.remove("is-playing");
-    motion.hidden = true;
-  });
-  motion.addEventListener("click", () => {
-    if (video.paused) {
-      playBackground();
-    } else {
-      video.pause();
-    }
-  });
-  reducedMotion.addEventListener("change", (event) => {
-    if (event.matches) {
-      video.pause();
-    }
-  });
-
-  motion.hidden = false;
-  if (!reducedMotion.matches) {
-    playBackground();
+function playPreview(video) {
+  if (video.dataset.src && !video.hasAttribute("src")) {
+    video.src = video.dataset.src;
   }
+  video.play().catch(() => {
+    // The visitor can use the play button if autoplay is blocked.
+  });
 }
 
-const previews = new Map(
-  Array.from(document.querySelectorAll("video[data-preview]"), (preview) => [
-    preview,
-    { visible: false, optedOut: false },
-  ]),
-);
-
-function updatePreview(preview, state) {
+function updatePreview(video, state) {
   if (!state.visible || reducedMotion.matches) {
-    preview.pause();
-  } else if (!state.optedOut && preview.paused) {
-    preview.play().catch(() => {
-      // Native controls remain available when autoplay is blocked.
-    });
+    video.pause();
+  } else if (state.autoPlay && video.paused && !video.error) {
+    playPreview(video);
   }
 }
 
@@ -74,21 +34,37 @@ const previewObserver = new IntersectionObserver((entries) => {
   }
 }, { threshold: 0.35 });
 
-for (const [preview, state] of previews) {
-  preview.addEventListener("pause", () => {
-    if (state.visible && !reducedMotion.matches && preview.paused) {
-      state.optedOut = true;
+for (const button of document.querySelectorAll("[data-video-control]")) {
+  const video = document.getElementById(button.getAttribute("aria-controls"));
+  const state = { visible: false, autoPlay: true };
+  previews.set(video, state);
+  video.addEventListener("playing", () => {
+    video.classList.add("is-playing");
+    button.textContent = labels.pause;
+  });
+  video.addEventListener("pause", () => {
+    button.textContent = labels.play;
+  });
+  video.addEventListener("error", () => {
+    video.classList.remove("is-playing");
+    button.hidden = true;
+  });
+  button.addEventListener("click", () => {
+    state.autoPlay = video.paused;
+    if (state.autoPlay) {
+      playPreview(video);
+    } else {
+      video.pause();
     }
   });
-  preview.addEventListener("play", () => {
-    state.optedOut = false;
-  });
-  previewObserver.observe(preview);
+  video.controls = false;
+  button.hidden = false;
+  previewObserver.observe(video);
 }
 
 reducedMotion.addEventListener("change", () => {
-  for (const [preview, state] of previews) {
-    updatePreview(preview, state);
+  for (const [video, state] of previews) {
+    updatePreview(video, state);
   }
 });
 

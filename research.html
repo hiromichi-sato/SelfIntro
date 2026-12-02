@@ -69,10 +69,10 @@
           <h3>海の渦は、どう動く？</h3>
           <p>絶対力学高度（ADT）の分布を日ごとに表示し、渦の位置と形の変化を追います。</p>
           <figure class="media-embed satellite-video">
-            <video width="500" height="500" controls muted loop playsinline preload="none" data-preview poster="./assets/satellite-video.webp" aria-labelledby="adt-title">
+            <video id="adt-video" width="500" height="500" controls muted loop playsinline preload="none" data-preview poster="./assets/satellite-video.webp" aria-labelledby="adt-title">
               <source src="./assets/satellite-eddy.mp4" type="video/mp4">
             </video>
-            <figcaption><span id="adt-title">絶対力学高度（ADT）の時系列</span><a href="./assets/satellite-eddy.mp4" aria-label="絶対力学高度の動画を開く">動画を開く</a></figcaption>
+            <figcaption class="video-caption"><a id="adt-title" href="./assets/satellite-eddy.mp4" aria-label="絶対力学高度の動画を開く">絶対力学高度（ADT）の時系列</a><button type="button" class="motion" data-video-control aria-controls="adt-video" aria-describedby="adt-title" hidden>映像を再生</button></figcaption>
           </figure>
         </article>
         <section class="method ship-archive" aria-labelledby="ship-photos-title">
@@ -113,16 +113,16 @@
           <h4 id="npzd-title">NPZDモデル</h4>
           <div class="gallery">
             <figure class="media-embed">
-              <video width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/plankton.webp" aria-labelledby="phy-title">
+              <video id="phy-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/plankton.webp" aria-labelledby="phy-title">
                 <source src="./assets/model-plankton.mp4" type="video/mp4">
               </video>
-              <figcaption><span id="phy-title">植物プランクトン（NPZD）</span><a href="./assets/model-plankton.mp4" aria-label="NPZDの植物プランクトン動画を開く">動画を開く</a></figcaption>
+              <figcaption class="video-caption"><a id="phy-title" href="./assets/model-plankton.mp4" aria-label="NPZDの植物プランクトン動画を開く">植物プランクトン（NPZD）</a><button type="button" class="motion" data-video-control aria-controls="phy-video" aria-describedby="phy-title" hidden>映像を再生</button></figcaption>
             </figure>
             <figure class="media-embed">
-              <video width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/nitrate.webp" aria-labelledby="no3-title">
+              <video id="no3-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/nitrate.webp" aria-labelledby="no3-title">
                 <source src="./assets/model-nitrate.mp4" type="video/mp4">
               </video>
-              <figcaption><span id="no3-title">硝酸塩（NPZD）</span><a href="./assets/model-nitrate.mp4" aria-label="NPZDの硝酸塩動画を開く">動画を開く</a></figcaption>
+              <figcaption class="video-caption"><a id="no3-title" href="./assets/model-nitrate.mp4" aria-label="NPZDの硝酸塩動画を開く">硝酸塩（NPZD）</a><button type="button" class="motion" data-video-control aria-controls="no3-video" aria-describedby="no3-title" hidden>映像を再生</button></figcaption>
             </figure>
           </div>
         </section>
@@ -131,16 +131,16 @@
           <p>小型・大型の植物プランクトンを分けて、分布の時間変化を見比べます。</p>
           <div class="gallery">
             <figure class="media-embed">
-              <video width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/izu-sphy.webp" aria-labelledby="izu-sphy-title">
+              <video id="izu-sphy-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/izu-sphy.webp" aria-labelledby="izu-sphy-title">
                 <source src="./assets/izu-sphy.mp4" type="video/mp4">
               </video>
-              <figcaption><span id="izu-sphy-title">小型植物プランクトン</span><a href="./assets/izu-sphy.mp4" aria-label="伊豆の小型植物プランクトン動画を開く">動画を開く</a></figcaption>
+              <figcaption class="video-caption"><a id="izu-sphy-title" href="./assets/izu-sphy.mp4" aria-label="伊豆の小型植物プランクトン動画を開く">小型植物プランクトン</a><button type="button" class="motion" data-video-control aria-controls="izu-sphy-video" aria-describedby="izu-sphy-title" hidden>映像を再生</button></figcaption>
             </figure>
             <figure class="media-embed">
-              <video width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/izu-lphy.webp" aria-labelledby="izu-lphy-title">
+              <video id="izu-lphy-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/izu-lphy.webp" aria-labelledby="izu-lphy-title">
                 <source src="./assets/izu-lphy.mp4" type="video/mp4">
               </video>
-              <figcaption><span id="izu-lphy-title">大型植物プランクトン</span><a href="./assets/izu-lphy.mp4" aria-label="伊豆の大型植物プランクトン動画を開く">動画を開く</a></figcaption>
+              <figcaption class="video-caption"><a id="izu-lphy-title" href="./assets/izu-lphy.mp4" aria-label="伊豆の大型植物プランクトン動画を開く">大型植物プランクトン</a><button type="button" class="motion" data-video-control aria-controls="izu-lphy-video" aria-describedby="izu-lphy-title" hidden>映像を再生</button></figcaption>
             </figure>
           </div>
         </section>
@@ -150,10 +150,10 @@
             <p>黒潮域の塩分分布が時間とともに変わる様子を可視化しています。</p>
           </div>
           <figure class="media-embed">
-            <video width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/kuroshio.webp" aria-labelledby="salinity-title">
+            <video id="salinity-video" width="1920" height="960" controls muted loop playsinline preload="none" data-preview poster="./assets/kuroshio.webp" aria-labelledby="salinity-title">
               <source src="./assets/model-kuroshio.mp4" type="video/mp4">
             </video>
-            <figcaption><span id="salinity-title">黒潮域の塩分</span><a href="./assets/model-kuroshio.mp4" aria-label="黒潮域の塩分の動画を開く">動画を開く</a></figcaption>
+            <figcaption class="video-caption"><a id="salinity-title" href="./assets/model-kuroshio.mp4" aria-label="黒潮域の塩分の動画を開く">黒潮域の塩分</a><button type="button" class="motion" data-video-control aria-controls="salinity-video" aria-describedby="salinity-title" hidden>映像を再生</button></figcaption>
           </figure>
         </section>
       </article>

@@ -93,8 +93,7 @@ nav a:hover, .footer a:hover { color: var(--accent); }
   transition: opacity .35s ease;
 }
 .hero-art video.is-playing { opacity: 1; }
-.hero-caption {
-  grid-area: 2 / 2 / 3 / 3;
+.video-caption {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -102,7 +101,9 @@ nav a:hover, .footer a:hover { color: var(--accent); }
   gap: .35rem .8rem;
   color: var(--light-text);
   font-size: .875rem;
+  font-weight: 400;
 }
+.hero-caption { grid-area: 2 / 2 / 3 / 3; }
 .hero-caption small { margin-inline-start: .5rem; color: var(--light-text); font-size: inherit; }
 .eyebrow { margin-bottom: 1.1rem; color: var(--heading-surface); font-size: .875rem; font-weight: 700; letter-spacing: .09em; }
 h1 {
@@ -206,8 +207,9 @@ figcaption { display: flex; justify-content: space-between; align-items: baselin
 .gallery, .model-single { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1rem 1.5rem; }
 .gallery { margin-top: 1rem; }
 .media-embed { min-width: 0; }
-.media-embed video { display: block; width: 100%; height: auto; object-fit: contain; border-radius: .55rem; }
-.media-embed figcaption a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--link); font-size: .95rem; }
+.media-embed video { display: block; width: 100%; height: auto; object-fit: contain; border-radius: .35rem; }
+.video-caption a { text-decoration-color: var(--line); }
+.video-caption a:hover { color: var(--link); text-decoration-color: currentColor; }
 .about { background: linear-gradient(var(--midwater), var(--ocean)); }
 .about .page-title, .achievements .page-title { color: var(--heading-deep); }
 .about .section-heading { align-items: start; }
